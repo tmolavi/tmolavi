@@ -21,7 +21,7 @@
 
 ## 🏛️ Selected Projects
 
-A curated selection of core open-source engineering initiatives spanning empirical AI measurement, static audit intelligence, autonomous site remediation, agent infrastructure, and developer skill distribution.
+A curated selection of core open-source engineering initiatives spanning empirical AI measurement, static audit intelligence, autonomous site remediation, agent operating systems, local persistent memory, and developer skill distribution.
 
 ```text
 Crawl & Web Intelligence       Query & Intent Discovery       Empirical AI Measurement       Audit & Diagnostics
@@ -40,6 +40,14 @@ Crawl & Web Intelligence       Query & Intent Discovery       Empirical AI Measu
                                                                                                    ▼
                                                                                           [Agent Skills Hub]
                                                                                      (Multi-Agent Skill Distribution)
+                                                                                                   │
+                                                                                                   ▼
+                                                                                        [TM Molavi Agentic OS]
+                                                                                      (Agents, Teams & Workflows)
+                                                                                                   │
+                                                                                                   ▼
+                                                                                         [TM Second Brain]
+                                                                                     (Local Persistent Memory)
 ```
 
 ---
@@ -100,6 +108,24 @@ Crawl & Web Intelligence       Query & Intent Discovery       Empirical AI Measu
 - **Role**: Standardized, production-tested skill catalog for AI coding agents (Claude Code, Cursor, OpenAI Codex, Antigravity).
 - **Scope**: Unified skill schemas, MCP configuration templates, and workflow patterns.
 
+### 10. [TM Second Brain (`tm-second-brain`)](https://github.com/tmolavi/tm-second-brain)
+**Open-Source, Model-Agnostic, Local-First Memory & Knowledge Infrastructure for AI Agents**
+- **Role**: Zero-cost ($0.00), local-first, modular persistent memory layer for autonomous AI agents. Features BM25 hybrid search, wikilink graph navigation, episodic and semantic memory replay, secret redaction, conflict resolution, and native FastMCP server integration.
+- **Core Technology**: Pure Python 3.10+ · FastMCP · SQLite · BM25 Retrieval · Obsidian Markdown Standard · MIT License.
+- **Evidence Artifact**: Comprehensive test suites, starter Obsidian vaults, live FastMCP server integration across Antigravity IDE, Hermes Agent, Claude Code, and Codex.
+
+### 11. [Iranian Enterprise AI Bridge (`iranian-enterprise-ai-bridge`)](https://github.com/tmolavi/iranian-enterprise-ai-bridge)
+**Open-Source Enterprise AI Bridge (ERP/CRM/BPMS -> AI Executive Intelligence)**
+- **Role**: Governed, zero-hallucination enterprise bridge connecting Iranian ERP/CRM/BPMS systems (Rahkaran System, Chargoon, Shomaran, Sepidar, MSSQL) to AI Executive Intelligence. Ensures subledger-to-GL reconciliation, zero numeric fabrication, and on-prem local model orchestration.
+- **Core Technology**: TypeScript · Node.js · Docker · MSSQL Connector · Strict Zero-Hallucination Guardrails.
+- **Evidence Artifact**: 13 unit tests, [100-Question CEO Benchmark Catalog](https://github.com/tmolavi/iranian-enterprise-ai-bridge/blob/main/docs/fa/CEO-QUESTIONS.md), and enterprise security compliance architecture.
+
+### 12. [Scholar Provenance (`scholar-provenance`)](https://github.com/tmolavi/scholar-provenance)
+**Autonomous Research-to-Paper Engine & Evidence-Ledger Paper Generator**
+- **Role**: Portable AI Agent Skill transforming software repositories, datasets, and empirical benchmarks into traceable, peer-review-ready academic manuscripts with strict evidence ledgers, automated verification gates, and zero citation fabrication.
+- **Core Technology**: Python · Markdown / LaTeX Pipeline · 17-Stage Synthesis Pipeline · 13 Quality Gates · MCP Server.
+- **Evidence Artifact**: 17-Stage Pipeline, 13 Gates, v0.4.0 verified release, and end-to-end reproducible paper generation.
+
 ---
 
 ### 1️⃣ AI Visibility & Empirical Measurement Stack
@@ -124,8 +150,8 @@ Production-ready skills, workflow patterns, and token-optimized developer resour
 
 | Repository | Purpose & Technical Role | Target Agents | Coverage |
 | :--- | :--- | :---: | :---: |
-| [**`molavi-agentic-os`**](https://github.com/tmolavi/molavi-agentic-os) | **TM AI Agent Toolkit (Flagship)**: Modular, model-agnostic agent operating framework. 12 specialist agents (100/100 Bot-Ready), 15 skills, 5 teams, pure-Python TaskQueue, Permission-Slip approval tickets & Free-First router. | Antigravity · Codex · Claude Code · Hermes · CLI | v0.1.0 · 5 Languages · MIT |
-| [**`tm-second-brain`**](https://github.com/tmolavi/tm-second-brain) | **TM Second Brain & Persistent Memory**: Local-first, $0.00, pure-Python & Markdown memory layer with BM25 + wikilink graph retrieval, conflict/correction history, secret redaction, Obsidian starter vaults & MCP server. ([Guide](https://molavi.pro/notes/tm-second-brain-persistent-memory)) | Hermes · Antigravity · Codex · Claude Code · Obsidian | v0.1.0 · 5 Languages · MIT |
+| [**`molavi-agentic-os`**](https://github.com/tmolavi/molavi-agentic-os) | **TM AI Agent Toolkit (Flagship)**: Modular, model-agnostic agent operating framework. 12 specialist agents (100/100 Bot-Ready), 24 skills, 5 teams, pure-Python TaskQueue, Permission-Slip approval tickets & Free-First router. | Antigravity · Codex · Claude Code · Hermes · CLI | v0.2.0 · 5 Languages · MIT |
+| [**`tm-second-brain`**](https://github.com/tmolavi/tm-second-brain) | **TM Second Brain & Persistent Memory**: Local-first, $0.00, pure-Python & Markdown memory layer with BM25 + wikilink graph retrieval, conflict/correction history, secret redaction, Obsidian starter vaults & MCP server. ([Guide](https://molavi.pro/notes/tm-second-brain-persistent-memory)) | Hermes · Antigravity · Codex · Claude Code · Obsidian | v0.3.0 · 5 Languages · MIT |
 | [**`humanize-ai-copywriter`**](https://github.com/tmolavi/humanize-ai-copywriter) | Universal Agent Skill & CLI for Zero-Entropy, undetectable human copywriting (100% bypass of GPTZero/Turnitin), high-conversion sales, few-shot voice cloning & dual SEO/GEO citations. | Antigravity · Claude Code · Cursor · Codex · n8n | v1.0.0 · 5 Languages |
 | [**`scholar-provenance`**](https://github.com/tmolavi/scholar-provenance) | Portable AI Agent Skill transforming repositories, datasets, and benchmarks into traceable, peer-review-ready academic papers with automated academic distribution kits and zero citation fabrication. | Claude Code · Antigravity · Hermes · Codex · MCP | 17-Stage Pipeline · 13 Gates · v0.4.0 |
 | [**`hermes-meeting-intelligence`**](https://github.com/tmolavi/hermes-meeting-intelligence) | Open-source meeting intelligence skills for Hermes Agent: speaker-aware transcriptions, cross-meeting persistent memory, and real-time AI workflows. | Hermes Agent · Python · MCP | Open-Source Skills |
@@ -184,11 +210,20 @@ Open for research initiatives, technical discussions, and architecture advisory 
 - **Research Initiatives**: [molavi.pro/research](https://molavi.pro/research)
 - **ORCID**: [0009-0009-6253-5354](https://orcid.org/0009-0009-6253-5354)
 - **Direct Email**: `taqimolavi@gmail.com`
+
+---
+
+<details>
+<summary>فارسی | معرفی به زبان فارسی</summary>
+
+### تقی مولوی | معمار سیستم‌های هوش مصنوعی و پژوهشگر GEO
+
 من در تقاطع **بهینه‌سازی برای موتورهای هوش مصنوعی (GEO)**، **سئوی مبتنی بر هوش مصنوعی (AEO)**، **زیرساخت‌های ایجنت‌های نرم‌افزاری** و **سیستم‌های خودکار اصلاح کد** فعالیت می‌کنم. تمامی ابزارها به صورت منبع‌باز و همراه با داده‌های تجربی و آزمون‌های قابل بازتولید منتشر شده‌اند:
 
-- **پایپ‌لاین دیده‌پذیری هوش مصنوعی و ترافیک خبری**: `news-traffic-engine` (فریم‌ورک خودکار سئو و GEO خبرگزاری‌ها با همکاری آژانس دیجیتال مارکتینگ اینتن)، `geo-scope` (بنچ‌مارک تجربی)، `answerpath-geo` (کشف پرسش‌ها)، `sage-audit` (موتور ارزیابی ۳ لایه)، `siteprobe` (ربات اصلاح خودکار کد) و `mcp-geo-server`.
-- **هوش مصنوعی سازمانی و اتصال ERP**: بستر متن‌باز `iranian-enterprise-ai-bridge` جهت اتصال امن و دترمینستیک نرم‌افزارهای سازمانی و کارخانجات به هوش مصنوعی مدیران ارشد با حفظ کامل حریم داده‌ها.
-- **زیرساخت ایجنت‌ها**: مهارت‌های تخصصی ایجنت برای Claude Code، Cursor، Codex و Antigravity (شامل `tm-second-brain` برای حافظه دائمی ۰ دلاری و مغز دوم، `scholar-provenance` جهت تبدیل پژوهش و کد به مقالات علمی معتبر، `bale-bot-skills`، `n8n-agent-skills` و `mcp-agent-skills-hub`).
+- **پایپ‌لاین دیده‌پذیری هوش مصنوعی و ترافیک خبری**: موتور جامع وب `molavi-web-intelligence`، فریم‌ورک خودکار سئو و GEO خبرگزاری‌ها `news-traffic-engine` (با همکاری آژانس دیجیتال مارکتینگ اینتن)، بنچ‌مارک تجربی `geo-scope`، کشف پرسش‌های `answerpath-geo`، موتور ارزیابی ۳ لایه `sage-audit`، ربات اصلاح خودکار کد `siteprobe` و سرور پروتکل کانتکست `mcp-geo-server`.
+- **هوش مصنوعی سازمانی و اتصال ERP**: بستر متن‌باز `iranian-enterprise-ai-bridge` جهت اتصال امن و دترمینستیک نرم‌افزارهای سازمانی و کارخانجات (راهکاران، چارگون، شماران، سپیدار و دیتابیس‌های MSSQL) به هوش مصنوعی مدیران ارشد با حفظ کامل حریم داده‌ها.
+- **زیرساخت ایجنت‌ها و سیستم‌های خودکار**: سیستم‌عامل جامع ایجنت‌ها `molavi-agentic-os` (تولکیت پرچمدار TM AI Agent)، حافظه دائمی و مغز دوم محلی `tm-second-brain` (صفر دلاری با پشتیبانی آبسیدین)، کپی‌رایتر بدون ردپای هوش مصنوعی `humanize-ai-copywriter`، تولید مقالات علمی از پژوهش `scholar-provenance`، هوش جلسات `hermes-meeting-intelligence`، و کاتالوگ مهارت‌های ایجنت (`bale-bot-skills`، `n8n-agent-skills`، `lean-agent-skills`، `agent-project-discovery-skill` و `mcp-agent-skills-hub`).
+- **برنامه‌ها و ابزارهای کاربردی**: استودیوی دوقلوی دیجیتال `hamzad-avatar-studio`، بسته‌های لاراول `laravel-ai-summary`، ابزار بازنویسی خبری `geo-aeo-news-engine` و اپلیکیشن `ivna-app`.
 - **یادداشت‌ها و مقالات پژوهشی**: در [Molavi.pro فارسی](https://molavi.pro/fa) در دسترس است.
 
 </details>
@@ -200,8 +235,9 @@ Open for research initiatives, technical discussions, and architecture advisory 
 
 Üretken Arama Motoru Optimizasyonu (GEO), Cevap Motoru Optimizasyonu (AEO), yapay zekâ aracı altyapıları ve otomatik kod düzeltme sistemleri üzerine açık kaynaklı araçlar ve ampirik benchmarklar geliştiriyorum:
 
-- **Yapay Zekâ Görünürlük Yığını**: `geo-scope`, `answerpath-geo`, `sage-audit`, `siteprobe`, `mcp-geo-server`.
-- **Ajan Mühendisliği**: `tm-second-brain` ($0.00 çevrimdışı kalıcı hafıza ve ikinci beyin), Cursor, Claude Code, Codex ve Antigravity için üretim odaklı ajan becerileri (`scholar-provenance` bilimsel makale üretim becerisi dahil).
+- **Yapay Zekâ Görünürlük Yığını**: `molavi-web-intelligence`, `news-traffic-engine`, `geo-scope`, `answerpath-geo`, `sage-audit`, `siteprobe`, `mcp-geo-server`.
+- **Kurumsal Yapay Zekâ**: `iranian-enterprise-ai-bridge` (Kurumsal ERP/CRM sistemlerini yerel ve güvenli yapay zekâya bağlayan açık kaynak köprü).
+- **Ajan Mühendisliği ve Altyapı**: `molavi-agentic-os` (amiral gemisi ajan işletim sistemi), `tm-second-brain` ($0.00 çevrimdışı kalıcı hafıza ve ikinci beyin), `humanize-ai-copywriter`, `scholar-provenance` (bilimsel makale üretim becerisi), `bale-bot-skills`, `n8n-agent-skills`, `mcp-agent-skills-hub`.
 - **Araştırmalar**: [Molavi.pro Türkçe](https://molavi.pro/tr).
 
 </details>
@@ -213,8 +249,9 @@ Open for research initiatives, technical discussions, and architecture advisory 
 
 Süni intellekt axtarış sistemlərində görünürlük (GEO/AEO), avtonom agent infrastrukturları və kod təmiri sistemləri üzrə açıq mənbəli alətlər hazırlayıram:
 
-- **Süni İntellekt Görünürlük Şəbəkəsi**: `geo-scope`, `answerpath-geo`, `sage-audit`, `siteprobe`, `mcp-geo-server`.
-- **Agent Mühəndisliyi**: `tm-second-brain` ($0.00 oflayn davamlı yaddaş və ikinci beyin), `scholar-provenance` (elmi məqalə və tədqiqat bacarığı), `bale-bot-skills`, `mcp-agent-skills-hub`.
+- **Süni İntellekt Görünürlük Şəbəkəsi**: `molavi-web-intelligence`, `news-traffic-engine`, `geo-scope`, `answerpath-geo`, `sage-audit`, `siteprobe`, `mcp-geo-server`.
+- **Müəssisə Süni İntellekti**: `iranian-enterprise-ai-bridge` (ERP/CRM sistemlərini rəhbər süni intellektinə bağlayan təhlükəsiz körpü).
+- **Agent Mühəndisliyi**: `molavi-agentic-os` (əsas agent əməliyyat sistemi), `tm-second-brain` ($0.00 oflayn davamlı yaddaş və ikinci beyin), `humanize-ai-copywriter`, `scholar-provenance` (elmi məqalə və tədqiqat bacarığı), `bale-bot-skills`, `mcp-agent-skills-hub`.
 - **Tədqiqat və Məqalələr**: [Molavi.pro Azərbaycan](https://molavi.pro/az).
 
 </details>
@@ -226,8 +263,9 @@ Süni intellekt axtarış sistemlərində görünürlük (GEO/AEO), avtonom agen
 
 أعمل على تطوير أنظمة مفتوحة المصدر واختبارات تجريبية قابلة لإعادة الإنتاج حول تحسين محركات الذكاء الاصطناعي (GEO)، وبنية الوكلاء الأذكياء (Agent Infrastructure)، والأدوات البرمجية الذكية:
 
-- **حزمة ظهور الذكاء الاصطناعي**: `geo-scope` و `answerpath-geo` و `sage-audit` و `siteprobe` و `mcp-geo-server`.
-- **بنية الوكلاء الأذكياء**: `tm-second-brain` (ذاكرة دائمة وعقل ثانٍ مجاني يعمل دون إنترنت)، ومهارات متقدمة للوكلاء الذاتيين (بما في ذلك `scholar-provenance` لإعداد الأوراق والبحوث الأكاديمية الموثقة).
+- **حزمة ظهور الذكاء الاصطناعي**: `molavi-web-intelligence` و `news-traffic-engine` و `geo-scope` و `answerpath-geo` و `sage-audit` و `siteprobe` و `mcp-geo-server`.
+- **الذكاء الاصطناعي للمؤسسات**: `iranian-enterprise-ai-bridge` (ربط أنظمة ERP/CRM بالذكاء التنفيذي بدقة متناهية).
+- **بنية الوكلاء الأذكياء**: `molavi-agentic-os` (النظام التشغيلي الرائد للوكلاء المستقلين)، و `tm-second-brain` (ذاكرة دائمة وعقل ثانٍ مجاني يعمل دون إنترنت)، و `humanize-ai-copywriter`، و `scholar-provenance` (لإعداد الأوراق والبحوث الأكاديمية الموثقة)، و `bale-bot-skills` و `mcp-agent-skills-hub`.
 - **الأبحاث والملاحظات**: متوفرة على [Molavi.pro العربية](https://molavi.pro/ar).
 
 </details>
