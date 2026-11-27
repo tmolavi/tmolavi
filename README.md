@@ -126,6 +126,12 @@ Crawl & Web Intelligence       Query & Intent Discovery       Empirical AI Measu
 - **Core Technology**: Python · Markdown / LaTeX Pipeline · 17-Stage Synthesis Pipeline · 13 Quality Gates · MCP Server.
 - **Evidence Artifact**: 17-Stage Pipeline, 13 Gates, v0.4.0 verified release, and end-to-end reproducible paper generation.
 
+### 13. [TM-Agentic-Forge (`TM-Agentic-Forge`)](https://github.com/tmolavi/TM-Agentic-Forge)
+**Provider-Independent Agent Engineering Ecosystem for Antigravity, Hermes Core & Hermes Personal Desktop**
+- **Role**: Distills battle-tested engineering patterns from official agent architectures into a zero-dependency Python 3.10+ framework with 7-gate external capability security vetting, orchestrator least-privilege tool-scope linting, declarative `PreToolUse`/`PostToolUse`/`Stop` policy rules, 8-suite evaluation benchmarks, and non-destructive `tm-second-brain` integration.
+- **Core Technology**: Pure Python 3.10+ · Skill Forge · Agent Builder · Workflow Factory · 3 Isolated Runtime Adapters (Antigravity / Finland Linux Hermes Core / Mac Local Hermes Desktop) · 5 Languages (EN, FA, TR, AZ, RU) · MIT License.
+- **Evidence Artifact**: 18/18 passing test suites, 9/9 evaluation benchmarks (`pass_rate: 1.0`), and v0.1.0 release.
+
 ---
 
 ### 1️⃣ AI Visibility & Empirical Measurement Stack
@@ -151,6 +157,7 @@ Production-ready skills, workflow patterns, and token-optimized developer resour
 | Repository | Purpose & Technical Role | Target Agents | Coverage |
 | :--- | :--- | :---: | :---: |
 | [**`molavi-agentic-os`**](https://github.com/tmolavi/molavi-agentic-os) | **TM AI Agent Toolkit (Flagship)**: Modular, model-agnostic agent operating framework. 12 specialist agents (100/100 Bot-Ready), 24 skills, 5 teams, pure-Python TaskQueue, Permission-Slip approval tickets & Free-First router. | Antigravity · Codex · Claude Code · Hermes · CLI | v0.2.0 · 5 Languages · MIT |
+| [**`TM-Agentic-Forge`**](https://github.com/tmolavi/TM-Agentic-Forge) | **Provider-Independent Agent Engineering Forge**: 7-gate external skill/plugin security vetting, orchestrator tool-scope linting, declarative constitution/policy hooks, 8-suite evaluation engine & 3 isolated runtime adapters. | Antigravity · Hermes Core · Hermes Desktop | v0.1.0 · 5 Languages · MIT |
 | [**`tm-second-brain`**](https://github.com/tmolavi/tm-second-brain) | **TM Second Brain & Persistent Memory**: Local-first, $0.00, pure-Python & Markdown memory layer with BM25 + wikilink graph retrieval, conflict/correction history, secret redaction, Obsidian starter vaults & MCP server. ([Guide](https://molavi.pro/notes/tm-second-brain-persistent-memory)) | Hermes · Antigravity · Codex · Claude Code · Obsidian | v0.3.0 · 5 Languages · MIT |
 | [**`humanize-ai-copywriter`**](https://github.com/tmolavi/humanize-ai-copywriter) | Universal Agent Skill & CLI for Zero-Entropy, undetectable human copywriting (100% bypass of GPTZero/Turnitin), high-conversion sales, few-shot voice cloning & dual SEO/GEO citations. | Antigravity · Claude Code · Cursor · Codex · n8n | v1.0.0 · 5 Languages |
 | [**`scholar-provenance`**](https://github.com/tmolavi/scholar-provenance) | Portable AI Agent Skill transforming repositories, datasets, and benchmarks into traceable, peer-review-ready academic papers with automated academic distribution kits and zero citation fabrication. | Claude Code · Antigravity · Hermes · Codex · MCP | 17-Stage Pipeline · 13 Gates · v0.4.0 |
